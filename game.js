@@ -33,9 +33,9 @@ function makeWorld(){
 }
 makeWorld();
 function makePerson(color=0x343b35,robe=0x303a32,identity=''){const g=new THREE.Group();
- const skinColor=identity==='noelle'?0xf1cdb5:identity==='yuno'?0xd8a77f:identity==='mereoleona'?0xe0a37d:0xc18d67;
+ const skinColor=identity==='asta'?0xb98b65:identity==='noelle'?0xf1cdb5:identity==='yuno'?0xd8a77f:identity==='mereoleona'?0xe0a37d:0xc18d67;
  const skin=mat(skinColor,.58);const cloth=mat(robe,.72);const darkCloth=mat(0x20251f,.82);const boot=mat(0x181b18,.76);
- const hair=mat(identity==='asta'?0x242426:identity==='yami'?0x15171b:identity==='yuno'?0x1d2027:identity==='noelle'?0xbfc1ba:identity==='mereoleona'?0xb64d32:0x49382d,.48);
+ const hair=mat(identity==='asta'?0xaaa9a2:identity==='yami'?0x15171b:identity==='yuno'?0x1d2027:identity==='noelle'?0xbfc1ba:identity==='mereoleona'?0xb64d32:0x49382d,.48);
  // legs, boots and articulated proportions
  for(const side of [-1,1]){const leg=new THREE.Mesh(new THREE.CapsuleGeometry(.105,.58,7,10),darkCloth);leg.position.set(side*.17,.36,0);leg.scale.set(1,1,.82);leg.castShadow=true;g.add(leg);const knee=new THREE.Mesh(new THREE.SphereGeometry(.115,10,8),cloth);knee.position.set(side*.17,.57,.12);knee.scale.set(1,.75,.55);g.add(knee);const bootMesh=new THREE.Mesh(new THREE.CapsuleGeometry(.13,.18,5,8),boot);bootMesh.position.set(side*.17,.11,.08);bootMesh.scale.set(1,.75,1.45);bootMesh.castShadow=true;g.add(bootMesh)}
  // shaped torso, shoulders, arms and hands
